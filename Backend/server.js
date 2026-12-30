@@ -11,7 +11,7 @@ app.use(cors()) // one domain connect to another domain like 5173 connect to 450
 const mongo_url=process.env.MONGO_URL
 mongo.connect(mongo_url).then(() => {
     console.log("Database is connected");
-}).catch(() => {
+}).catch((err) => {
     console.log("Database is not connected");
 })
 
